@@ -1,17 +1,24 @@
-# LabLDAP v0.7.2 release notes
+# LabLDAP v0.7.3 release notes
 
-Date: 2026-10-26  
-Tag: **v0.7.2** (on the squash commit of the v0.7.2 notes PR)  
-Prior: [v0.7.1](https://github.com/hilather/go-lab-ldap-mcp/releases/tag/v0.7.1)  
+Date: 2026-12-07  
+Tag: **v0.7.3** (on the squash commit of the v0.7.3 notes PR)  
+Prior: [v0.7.2](https://github.com/hilather/go-lab-ldap-mcp/releases/tag/v0.7.2)  
 Images: `labldap-control:dev`, `labldap-bootstrap:dev`, `labldapd:dev` (OD-004; do not push)
 
-v0.7.2 is a toolchain patch over v0.7.1
-([#38](https://github.com/hilather/go-lab-ldap-mcp/pull/38),
-[#39](https://github.com/hilather/go-lab-ldap-mcp/pull/39)). No behavior
+v0.7.3 is a toolchain patch over v0.7.2
+([#41](https://github.com/hilather/go-lab-ldap-mcp/pull/41)). No behavior
 change and no directory-revision change. The v0.7.0 upgrade risks below still
-apply to a v0.6.0 → v0.7.2 upgrade. Earlier releases are summarized at the end.
+apply to a v0.6.0 → v0.7.3 upgrade. Earlier releases are summarized at the end.
 
-## Unreleased (after v0.7.2)
+## Unreleased (after v0.7.3)
+
+Nothing yet.
+
+## v0.7.3
+
+Date: 2026-12-07. Toolchain patch over v0.7.2
+([#41](https://github.com/hilather/go-lab-ldap-mcp/pull/41)). No behavior change and
+no directory-revision change.
 
 - Go toolchain 1.26.10 → 1.26.11 (`go.mod` `toolchain`, CI and Makefile
   `GOTOOLCHAIN`, `deploy/docker/golang.digest`, Dockerfiles, toolchain tools
@@ -167,8 +174,8 @@ of 2026-10-04 to add `moddn` and grant it in the runtime ACIs).
 
 | Component | Pin |
 | --- | --- |
-| LabLDAP source | `v0.7.2` (`git describe`; see `dist/release/provenance.json`) |
-| Go | 1.26 / toolchain `go1.26.10` |
+| LabLDAP source | `v0.7.3` (`git describe`; see `dist/release/provenance.json`) |
+| Go | 1.26 / toolchain `go1.26.11` |
 | Node / pnpm | 22.14.0 / `pnpm@10.14.0` |
 | React | 19.2.8 |
 | 389 DS | `quay.io/389ds/dirsrv` digest in `deploy/docker/dirsrv.digest` (`389-ds-base-2.4.6`) |
@@ -279,7 +286,7 @@ Product acceptance:
 - The live browser smoke (native) moves an entry from people to groups and respells it
   ([#33](https://github.com/hilather/go-lab-ldap-mcp/pull/33)).
 
-Security: the toolchain is `go1.26.10` ([#38](https://github.com/hilather/go-lab-ldap-mcp/pull/38)); there are no approved
+Security: the toolchain is `go1.26.11` ([#41](https://github.com/hilather/go-lab-ldap-mcp/pull/41)); there are no approved
 exceptions. See
 [dependency-policy.md](https://github.com/hilather/go-lab-ldap-mcp/blob/main/docs/security/dependency-policy.md).
 
